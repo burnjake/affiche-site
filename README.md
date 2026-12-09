@@ -1,2 +1,3 @@
 # affiche-site
-Public static site for affiche: Paris events, facts and links only. Generated automatically; see burnjake/affiche.
+
+Generated automatically by affiche, a personal project; don't edit by hand. To ask for listings to be removed or corrected, open an issue.
